@@ -362,6 +362,57 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
 .lightbox .specs{width:min(520px,100%); margin:0;}
 .lightbox figure>*{flex-shrink:0;}
 
+/* ---------- effects ---------- */
+main{overflow:hidden; display:block;}
+html{overflow-x:clip;}
+.hero-deck{position:relative; z-index:2; width:min(520px,100%); aspect-ratio:5/4; margin:46px auto 0; flex-shrink:0;}
+.hero-deck button{position:absolute; width:70%; padding:0; border-radius:14px; overflow:hidden; border:1px solid rgba(201,162,75,.45);
+  box-shadow:0 26px 60px rgba(0,0,0,.6); rotate:var(--r); animation:float 7s ease-in-out infinite; animation-delay:var(--t); transition:scale .35s var(--ease);}
+.hero-deck button:hover, .hero-deck button:focus-visible{scale:1.07; z-index:4;}
+.hero-deck img{width:100%; height:100%; object-fit:cover;}
+.hero-deck .a{top:2%; right:0; --r:7deg; --t:0s; aspect-ratio:16/9;}
+.hero-deck .b{top:18%; left:0; width:46%; --r:-9deg; --t:-2.3s; aspect-ratio:3/4; z-index:2;}
+.hero-deck .c{bottom:2%; right:6%; --r:-3deg; --t:-4.6s; aspect-ratio:16/9; z-index:3;}
+@keyframes float{0%,100%{translate:0 0;} 50%{translate:0 -14px;}}
+header.hero{flex-direction:column; justify-content:center;}
+.hero-inner{width:100%;}
+@media (min-width:1100px){
+  header.hero{flex-direction:row; gap:3vw; padding-left:8vw;}
+  .hero-deck{margin:0; width:38vw; max-width:560px;}
+  .hero-inner{flex:1;}
+}
+
+.marquee{position:relative; z-index:2; direction:ltr; overflow:hidden; padding:14px 0; background:var(--gold); color:var(--ink);
+  rotate:-1.6deg; scale:1.04; margin:18px 0; box-shadow:0 14px 40px rgba(0,0,0,.45);}
+.marquee div{display:flex; width:max-content; animation:slide 30s linear infinite;}
+.marquee span{font-family:'Lalezar',sans-serif; font-size:1.25rem; letter-spacing:2px; white-space:nowrap; padding-right:26px;}
+.marquee.alt{background:var(--ink-3); color:var(--gold-soft); rotate:1.2deg;}
+.marquee.alt div{animation-direction:reverse;}
+@keyframes slide{to{transform:translateX(-50%);}}
+
+section.category{overflow:hidden;}
+section.category::before{content:attr(data-word); position:absolute; top:2vh; left:0; direction:ltr; pointer-events:none; white-space:nowrap;
+  font:400 clamp(4rem,15vw,12rem)/1 'Lalezar',sans-serif; color:transparent; -webkit-text-stroke:1px rgba(201,162,75,.16);
+  translate:var(--drift,0) 0;}
+
+.card::after{content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none; opacity:0; transition:opacity .35s;
+  background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%), rgba(230,200,119,.2), transparent 65%);}
+.card:hover::after, .card.is-focus::after{opacity:1;}
+.card.is-focus{border-color:rgba(201,162,75,.75); box-shadow:0 0 0 1px rgba(201,162,75,.25), 0 18px 50px rgba(201,162,75,.16);}
+.card.is-focus::before{transform:none;}
+.card .frame img{transition:filter .5s, scale 1.2s var(--ease);}
+.card:hover .frame img, .card.is-focus .frame img{scale:1.045;}
+
+.lb-glow{position:absolute; inset:-60px; z-index:-1; background-size:cover; background-position:center; filter:blur(70px) saturate(1.6); opacity:.35; pointer-events:none;}
+.lightbox{overflow:hidden; isolation:isolate;}
+
+.to-top{position:fixed; left:18px; bottom:18px; z-index:90; width:54px; height:54px; border-radius:50%; display:grid; place-items:center;
+  background:conic-gradient(var(--gold) var(--p,0%), rgba(242,236,221,.14) 0); opacity:0; pointer-events:none; translate:0 14px; transition:.35s var(--ease);
+  transition-property:opacity,translate; text-decoration:none;}
+.to-top b{width:48px; height:48px; border-radius:50%; background:var(--ink-2); display:grid; place-items:center; color:var(--gold); font-size:1.2rem;}
+.to-top.show{opacity:1; pointer-events:auto; translate:0 0;}
+@media (prefers-reduced-motion: reduce){.hero-deck button, .marquee div{animation:none !important;} .card .frame img{scale:1 !important;}}
+
 </style>
 <noscript><style>[data-reveal]{opacity:1 !important;transform:none !important;}</style></noscript>
 </head>
@@ -422,12 +473,18 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
       </a>
     </div>
   </div>
+  <div class="hero-deck">
+    <button class="a" data-open="g01-aura-final.jpg" aria-label="افتح AURA Kinetic"><img src="g01-aura-final.jpg" alt=""></button>
+    <button class="b" data-open="g06-cairo-jazz.jpg" aria-label="افتح Cairo Jazz"><img src="g06-cairo-jazz.jpg" alt=""></button>
+    <button class="c" data-open="g04-nileroast.jpg" aria-label="افتح NileRoast"><img src="g04-nileroast.jpg" alt=""></button>
+  </div>
   <a class="scroll-cue" href="#gallery">اتفرج على الشغل <span class="bar"></span></a>
 </header>
 <main>
+<div class="marquee" aria-hidden="true"><div><span>KEY VISUALS ✦ BRAND IDENTITY ✦ PACKAGING ✦ POSTERS ✦ MOTION ✦ SOCIAL MEDIA ✦</span><span>KEY VISUALS ✦ BRAND IDENTITY ✦ PACKAGING ✦ POSTERS ✦ MOTION ✦ SOCIAL MEDIA ✦</span><span>KEY VISUALS ✦ BRAND IDENTITY ✦ PACKAGING ✦ POSTERS ✦ MOTION ✦ SOCIAL MEDIA ✦</span><span>KEY VISUALS ✦ BRAND IDENTITY ✦ PACKAGING ✦ POSTERS ✦ MOTION ✦ SOCIAL MEDIA ✦</span></div></div>
 
 <!-- ===================== SELECTED WORK ===================== -->
-<section class="category gal" id="gallery">
+<section class="category gal" id="gallery" data-word="SELECTED">
   <div class="cat-head" data-reveal>
     <div>
       <span class="tag">SELECTED WORK</span>
@@ -542,8 +599,10 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
   </div>
 </section>
 
+<div class="marquee alt" aria-hidden="true"><div><span>PHOTOSHOP ✦ ILLUSTRATOR ✦ AFTER EFFECTS ✦ PREMIERE PRO ✦ CANVA ✦</span><span>PHOTOSHOP ✦ ILLUSTRATOR ✦ AFTER EFFECTS ✦ PREMIERE PRO ✦ CANVA ✦</span><span>PHOTOSHOP ✦ ILLUSTRATOR ✦ AFTER EFFECTS ✦ PREMIERE PRO ✦ CANVA ✦</span><span>PHOTOSHOP ✦ ILLUSTRATOR ✦ AFTER EFFECTS ✦ PREMIERE PRO ✦ CANVA ✦</span></div></div>
+
 <!-- ===================== RESTAURANT BRANDING ===================== -->
-<section class="category rest" id="rest">
+<section class="category rest" id="rest" data-word="GALAXY">
   <div class="cat-head" data-reveal>
     <div>
       <span class="tag">RESTAURANT BRANDING</span>
@@ -581,7 +640,7 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
 </section>
 
 <!-- ===================== LOGO DESIGN ===================== -->
-<section class="category brand" id="brand">
+<section class="category brand" id="brand" data-word="LOGOS">
   <div class="cat-head" data-reveal>
     <div>
       <span class="tag">LOGO DESIGN</span>
@@ -601,7 +660,7 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
 </section>
 
 <!-- ===================== MEDICAL / SCIENTIFIC ===================== -->
-<section class="category med" id="med">
+<section class="category med" id="med" data-word="MEDICAL">
   <div class="cat-head" data-reveal>
     <div>
       <span class="tag">MEDICAL / SCIENTIFIC</span>
@@ -627,7 +686,7 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
 </section>
 
 <!-- ===================== SOCIAL MEDIA ===================== -->
-<section class="category soc" id="soc">
+<section class="category soc" id="soc" data-word="SOCIAL">
   <div class="cat-head" data-reveal>
     <div>
       <span class="tag">SOCIAL MEDIA</span>
@@ -690,7 +749,10 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
 {"@context":"https://schema.org","@type":"Person","name":"Mohamed Basuny Abdo","alternateName":"محمد بسيونى عبده","email":"mailto:mo.basunyayed@gmail.com","telephone":"+201550746066","url":"https://mobasunyayed-cell.github.io/My-Portofolio/","sameAs":["https://www.linkedin.com/in/mohamed-basuny-abdo-782693399/"]}
 </script>
 
+<a class="to-top" id="to-top" href="#top" aria-label="لأعلى الصفحة"><b>↑</b></a>
+
 <div class="lightbox" id="lb" role="dialog" aria-modal="true" aria-label="عرض الصورة">
+  <div class="lb-glow" id="lb-glow"></div>
   <button class="lb-btn lb-close" id="lb-close" aria-label="إغلاق">إغلاق ✕</button>
   <button class="lb-btn lb-prev" id="lb-prev" aria-label="السابق">›</button>
   <button class="lb-btn lb-next" id="lb-next" aria-label="التالي">‹</button>
@@ -840,6 +902,7 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
     var img = card.querySelector('img');
     lbImg.src = img.dataset.full || img.src;
     lbImg.alt = img.alt || '';
+    document.getElementById('lb-glow').style.backgroundImage = 'url("' + lbImg.getAttribute('src') + '")';
     lbTitle.textContent = card.querySelector('.cap b').textContent;
     lbSub.textContent = (card.querySelector('.cap small') || {textContent: ''}).textContent;
     document.getElementById('lb-specs').innerHTML = card.querySelector('.specs').innerHTML;
@@ -910,6 +973,45 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
       step(dx < 0 ? 1 : -1);
     }
   }, { passive: true });
+
+  /* ---------------- effects ---------------- */
+  document.querySelectorAll('[data-open]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var img = document.querySelector('.card img[src="' + b.dataset.open + '"]');
+      open(img.closest('.card'));
+    });
+  });
+
+  var toTop = document.getElementById('to-top');
+  var sects = document.querySelectorAll('section.category');
+  function fx() {
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    toTop.style.setProperty('--p', (max > 0 ? window.scrollY / max * 100 : 0) + '%');
+    toTop.classList.toggle('show', window.scrollY > window.innerHeight * 0.8);
+    if (!prefersLess()) sects.forEach(function (s) {
+      s.style.setProperty('--drift', (s.getBoundingClientRect().top * -0.12).toFixed(0) + 'px');
+    });
+  }
+  window.addEventListener('scroll', function () { requestAnimationFrame(fx); }, { passive: true });
+  fx();
+
+  document.querySelectorAll('.card').forEach(function (card) {
+    function spot(e) {
+      var r = card.getBoundingClientRect();
+      card.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+      card.style.setProperty('--my', (e.clientY - r.top) + 'px');
+    }
+    card.addEventListener('pointermove', spot);
+    card.addEventListener('pointerdown', spot);
+  });
+
+  // touch screens have no hover: light up the card in the middle of the screen
+  if (!fine.matches && 'IntersectionObserver' in window) {
+    var focusIo = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { en.target.classList.toggle('is-focus', en.isIntersecting); });
+    }, { rootMargin: '-48% 0px -48% 0px' });
+    document.querySelectorAll('.card').forEach(function (c) { focusIo.observe(c); });
+  }
 
   /* ---------------- hero ink canvas ---------------- */
   var canvas = document.getElementById('ink');
