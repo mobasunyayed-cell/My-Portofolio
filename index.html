@@ -347,12 +347,11 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
 
 /* ---------- project descriptions ---------- */
 .card .cap{padding-bottom:8px;}
-.card .info{padding:0 17px 17px;}
-.card .desc{color:var(--paper-dim); font-size:.84rem; line-height:1.85;
-  display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3; overflow:hidden;}
-.tags{list-style:none; display:flex; flex-wrap:wrap; gap:6px; margin-top:12px;}
-.tags li{font-size:.7rem; color:var(--gold-soft); border:1px solid rgba(201,162,75,.3);
-  background:rgba(201,162,75,.07); border-radius:999px; padding:2px 10px;}
+.specs{margin:0 17px 17px; border-top:1px solid var(--line); text-align:left;}
+.specs>div{display:grid; grid-template-columns:72px 1fr; gap:10px; padding:7px 0; border-bottom:1px solid rgba(242,236,221,.07);}
+.specs>div:last-child{border-bottom:0; padding-bottom:0;}
+.specs dt{font-size:.68rem; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:var(--gold); padding-top:2px;}
+.specs dd{font-size:.82rem; color:var(--paper); line-height:1.6;}
 .card::before{content:""; position:absolute; top:0; right:0; left:0; height:3px; z-index:2;
   background:linear-gradient(90deg,transparent,var(--gold),transparent); transform:scaleX(0); transition:transform .5s var(--ease);}
 .card:hover::before, .card:focus-visible::before{transform:none;}
@@ -360,8 +359,7 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
 .lightbox figure{max-height:90vh; overflow-y:auto; overscroll-behavior:contain;}
 .lightbox img{max-height:62vh;}
 .lb-btn{z-index:2;}
-.lb-desc{max-width:680px; text-align:center; color:var(--paper-dim); font-size:.92rem; line-height:1.9;}
-.lightbox .tags{justify-content:center; margin-top:0;}
+.lightbox .specs{width:min(520px,100%); margin:0;}
 .lightbox figure>*{flex-shrink:0;}
 
 </style>
@@ -453,91 +451,91 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
     <article class="card" data-cat="kv" data-reveal style="--d:0ms" tabindex="0" role="button" aria-label="افتح AURA Kinetic · كي فيجوال">
       <div class="frame"><img src="g01-aura-final.jpg" data-full="g01-aura-final.jpg" alt="AURA Kinetic · الكي فيجوال النهائي لحذاء رياضي" loading="lazy" decoding="async" width="1200" height="670"></div>
       <div class="cap"><div><b>AURA Kinetic</b><small>كي فيجوال نهائي · 3D &amp; Photoshop</small></div><span class="plate">01</span></div>
-      <div class="info"><p class="desc">الكي فيجوال النهائي لحذاء رياضي: الحذاء طاير فوق أرضية عاكسة، وإضاءة نيون سماوي وبنفسجي بترسم حركته. الدخان وشعاع الضوء العلوي بيعزلوا المنتج عن الخلفية ويخلوه مركز المشهد.</p><ul class="tags"><li>إضاءة نيون</li><li>إحساس بالحركة</li><li>إعلان منتج</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Key Visual</bdi></dd></div><div><dt>Style</dt><dd><bdi>Neon Lighting · Dynamic</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Sneaker · Reflection · Smoke</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
 
     <article class="card" data-cat="kv" data-reveal style="--d:60ms" tabindex="0" role="button" aria-label="افتح AURA Kinetic · قبل وبعد">
       <div class="frame"><img src="g02-aura-beforeafter.jpg" data-full="g02-aura-beforeafter.jpg" alt="AURA Kinetic · مقارنة قبل وبعد بين الريندر الأساسي والنسخة النهائية" loading="lazy" decoding="async" width="1200" height="670"></div>
       <div class="cap"><div><b>AURA Kinetic · قبل / بعد</b><small>ريندر أساسي مقابل النسخة النهائية</small></div><span class="plate">02</span></div>
-      <div class="info"><p class="desc">مقارنة بين الريندر الرمادي والنسخة النهائية لنفس اللقطة، بتوضح إزاي الخامات والإضاءة والمؤثرات بتحول الشكل الخام لصورة إعلانية.</p><ul class="tags"><li>قبل / بعد</li><li>خامات</li><li>مؤثرات</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Before / After</bdi></dd></div><div><dt>Style</dt><dd><bdi>3D Render → Final</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Materials · Lighting · Effects</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
 
     <article class="card" data-cat="kv" data-reveal style="--d:120ms" tabindex="0" role="button" aria-label="افتح AeroSound Pro · كي فيجوال">
       <div class="frame"><img src="g03-aerosound.jpg" data-full="g03-aerosound.jpg" alt="AeroSound Pro · كي فيجوال لسماعة هيدفون" loading="lazy" decoding="async" width="1200" height="670"></div>
       <div class="cap"><div><b>AeroSound Pro</b><small>كي فيجوال منتج · Photoshop</small></div><span class="plate">03</span></div>
-      <div class="info"><p class="desc">عرض مفكك (Exploded View) لسماعة هيدفون بيكشف طبقاتها من جوه: السماعات والبوردة والبطارية. خلفية رمادي غامق وخطوط زرقا رفيعة بتوجه العين بين الأجزاء.</p><ul class="tags"><li>Exploded View</li><li>تفاصيل تقنية</li><li>خلفية داكنة</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Exploded View</bdi></dd></div><div><dt>Style</dt><dd><bdi>Dark · Tech</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Drivers · PCB · Battery</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
 
     <article class="card" data-cat="identity" data-reveal style="--d:180ms" tabindex="0" role="button" aria-label="افتح NileRoast Coffee · هوية بصرية">
       <div class="frame"><img src="g04-nileroast.jpg" data-full="g04-nileroast.jpg" alt="NileRoast Coffee · بورد الهوية البصرية الكاملة" loading="lazy" decoding="async" width="1200" height="675"></div>
       <div class="cap"><div><b>NileRoast Coffee</b><small>هوية بصرية كاملة · Illustrator</small></div><span class="plate">04</span></div>
-      <div class="info"><p class="desc">نظام هوية لبراند قهوة: العلامة بتجمع حبة البن وأشعة الشمس وموج النيل. البورد فيه نسخ الشعار وباليتة الألوان والخطوط والباترن وتصميم كيس القهوة.</p><ul class="tags"><li>شعار</li><li>باليتة ألوان</li><li>تغليف</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Brand Identity</bdi></dd></div><div><dt>Style</dt><dd><bdi>Warm · Classic</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Logo · Color Palette · Typography · Packaging</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
 
     <article class="card" data-cat="social" data-reveal style="--d:0ms" tabindex="0" role="button" aria-label="افتح PulseFit · كيت سوشيال ميديا">
       <div class="frame"><img src="g05-pulsefit.jpg" data-full="g05-pulsefit.jpg" alt="PulseFit · كيت حملة سوشيال ميديا" loading="lazy" decoding="async" width="1200" height="675"></div>
       <div class="cap"><div><b>PulseFit</b><small>كيت حملة سوشيال ميديا · Canva &amp; Photoshop</small></div><span class="plate">05</span></div>
-      <div class="info"><p class="desc">كيت حملة لاستوديو لياقة من ٤ قوالب: بوست وستوري وفلاير فعالية وغلاف كاروسيل. الأسود مع الأخضر الفسفوري والخطوط المايلة بيوحدوا القطع ويدوها طاقة.</p><ul class="tags"><li>٤ قوالب</li><li>سوشيال ميديا</li><li>لياقة</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Social Media Kit</bdi></dd></div><div><dt>Style</dt><dd><bdi>Bold · Sporty</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Post · Story · Flyer · Carousel</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
 
     <article class="card" data-cat="print" data-reveal style="--d:60ms" tabindex="0" role="button" aria-label="افتح Cairo Jazz Arts Festival 2026 · بوستر">
       <div class="frame"><img src="g06-cairo-jazz.jpg" data-full="g06-cairo-jazz.jpg" alt="Cairo Jazz Arts Festival 2026 · بوستر المهرجان" loading="lazy" decoding="async" width="864" height="1152"></div>
       <div class="cap"><div><b>Cairo Jazz Arts Festival 2026</b><small>بوستر المهرجان · Illustrator</small></div><span class="plate">06</span></div>
-      <div class="info"><p class="desc">بوستر مهرجان جاز وفنون: أشكال هندسية بتلمح لآلات موسيقية ومفاتيح بيانو، بألوان دافية مع الكحلي، وعنوان كبير مترتب حوالين الرسم.</p><ul class="tags"><li>تكوين هندسي</li><li>تايبوجرافي</li><li>بوستر</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Event Poster</bdi></dd></div><div><dt>Style</dt><dd><bdi>Geometric · Colorful</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Typography · Music Shapes</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
 
     <article class="card" data-cat="identity" data-reveal style="--d:120ms" tabindex="0" role="button" aria-label="افتح Oasis Botanicals · تغليف">
       <div class="frame"><img src="g07-oasis.jpg" data-full="g07-oasis.jpg" alt="Oasis Botanicals · تغليف منتجات سكين كير" loading="lazy" decoding="async" width="1200" height="675"></div>
       <div class="cap"><div><b>Oasis Botanicals</b><small>تغليف سكين كير · Illustrator &amp; Photoshop</small></div><span class="plate">07</span></div>
-      <div class="info"><p class="desc">تغليف لخط عناية بالبشرة: زجاجة وعلبتين وبرطمان بألوان طبيعية هادية وطباعة ذهبي، متصورين على حجر فاتح بإضاءة ناعمة.</p><ul class="tags"><li>سكين كير</li><li>ألوان طبيعية</li><li>تصوير منتج</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Packaging Design</bdi></dd></div><div><dt>Style</dt><dd><bdi>Minimal · Natural</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Bottle · Box · Jar · Mockup</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
 
     <article class="card" data-cat="print" data-reveal style="--d:180ms" tabindex="0" role="button" aria-label="افتح FinTech Horizon 2026 · إنفوجرافيك">
       <div class="frame"><img src="g08-fintech.jpg" data-full="g08-fintech.jpg" alt="FinTech Horizon 2026 · سلايد إنفوجرافيك" loading="lazy" decoding="async" width="1200" height="675"></div>
       <div class="cap"><div><b>FinTech Horizon 2026</b><small>سلايد إنفوجرافيك · Canva &amp; Illustrator</small></div><span class="plate">08</span></div>
-      <div class="info"><p class="desc">سلايد من تقرير سنوي لقطاع التكنولوجيا المالية: أرقام رئيسية ورسم بياني ومحاور استراتيجية، متقسمة في مربعات واضحة تتقري بسرعة.</p><ul class="tags"><li>إنفوجرافيك</li><li>عرض بيانات</li><li>Grid</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Infographic Slide</bdi></dd></div><div><dt>Style</dt><dd><bdi>Clean · Corporate</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Charts · KPIs · Grid Layout</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
 
     <article class="card" data-cat="kv" data-reveal style="--d:0ms" tabindex="0" role="button" aria-label="افتح VoltX E-Bike · كي فيجوال">
       <div class="frame"><img src="g09-voltx.jpg" data-full="g09-voltx.jpg" alt="VoltX · كي فيجوال إعلاني لدراجة كهربائية" loading="lazy" decoding="async" width="1200" height="675"></div>
       <div class="cap"><div><b>VoltX E-Bike</b><small>كي فيجوال إعلاني · Photoshop</small></div><span class="plate">09</span></div>
-      <div class="info"><p class="desc">إعلان لدراجة كهربائية: تيار أزرق ملفوف حوالين العجل بيرمز للقوة، وعنوان معدني كبير بيوازن الدراجة على الناحية التانية.</p><ul class="tags"><li>إعلان</li><li>إضاءة درامية</li><li>تايبوجرافي</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Ad Key Visual</bdi></dd></div><div><dt>Style</dt><dd><bdi>Cinematic · Electric</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Product · Headline · Light Effects</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
 
     <article class="card" data-cat="motion" data-reveal style="--d:60ms" tabindex="0" role="button" aria-label="افتح Echoes of the Nile · تايتل سيكوينس">
       <div class="frame"><img src="g10-echoes.jpg" data-full="g10-echoes.jpg" alt="Echoes of the Nile · ستايل فريمز لتيترات فيلم وثائقي" loading="lazy" decoding="async" width="1200" height="675"></div>
       <div class="cap"><div><b>Echoes of the Nile</b><small>تايتل سيكوينس · After Effects &amp; Illustrator</small></div><span class="plate">10</span></div>
-      <div class="info"><p class="desc">ستايل فريمز لتيترات فيلم وثائقي عن النيل: كارت العنوان وخريطة مجرى النهر ومشهد الغروب وشاشة الأسماء، بلون ذهبي موحد.</p><ul class="tags"><li>Style Frames</li><li>وثائقي</li><li>تيترات</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Title Sequence</bdi></dd></div><div><dt>Style</dt><dd><bdi>Documentary · Gold Tones</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Style Frames · Map · Credits</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
 
     <article class="card" data-cat="motion" data-reveal style="--d:120ms" tabindex="0" role="button" aria-label="افتح Desert Gold · كولور جريدنج">
       <div class="frame"><img src="g11-desert-gold.jpg" data-full="g11-desert-gold.jpg" alt="Desert Gold · مقارنة قبل وبعد لتصحيح الألوان" loading="lazy" decoding="async" width="1200" height="675"></div>
       <div class="cap"><div><b>Desert Gold</b><small>كولور جريدنج قبل / بعد · Premiere Pro</small></div><span class="plate">11</span></div>
-      <div class="info"><p class="desc">مقارنة تصحيح ألوان للقطة طريق صحراوي: من صورة باهتة بنظام Log لدرجات دافية وتباين أعلى بإحساس سينمائي.</p><ul class="tags"><li>Color Grading</li><li>قبل / بعد</li><li>سينمائي</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Color Grading</bdi></dd></div><div><dt>Style</dt><dd><bdi>Cinematic · Warm</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Log Footage · Final Grade</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
 
     <article class="card" data-cat="motion" data-reveal style="--d:180ms" tabindex="0" role="button" aria-label="افتح TechPulse Weekly · باكدجينج فيديو">
       <div class="frame"><img src="g12-techpulse.jpg" data-full="g12-techpulse.jpg" alt="TechPulse Weekly · نظام تغليف بصري لحلقات فيديو" loading="lazy" decoding="async" width="1200" height="675"></div>
       <div class="cap"><div><b>TechPulse Weekly</b><small>نظام باكدجينج فيديو · Photoshop, Premiere &amp; Canva</small></div><span class="plate">12</span></div>
-      <div class="info"><p class="desc">هوية لقناة تقنية أسبوعية: صورتين مصغرتين وLower Third وشاشة نهاية، بنيون بنفسجي وأزرق ثابت في كل العناصر.</p><ul class="tags"><li>Thumbnails</li><li>Lower Third</li><li>End Screen</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Video Packaging</bdi></dd></div><div><dt>Style</dt><dd><bdi>Neon · Tech</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Thumbnails · Lower Third · End Screen</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
 
     <article class="card" data-cat="motion" data-reveal style="--d:240ms" tabindex="0" role="button" aria-label="افتح Midnight Metro · ستوري بورد">
       <div class="frame"><img src="g13-midnight-metro.jpg" data-full="g13-midnight-metro.jpg" alt="Midnight Metro · ستوري بورد وتريتمنت لفيلم قصير" loading="lazy" decoding="async" width="1200" height="675"></div>
       <div class="cap"><div><b>Midnight Metro</b><small>ستوري بورد وتريتمنت · Creative Cloud</small></div><span class="plate">13</span></div>
-      <div class="info"><p class="desc">ستوري بورد من ٦ لقطات لمشهد نيو-نوار في محطة مترو، مع نوع كل لقطة وحركة الكاميرا وملاحظات المشهد.</p><ul class="tags"><li>ستوري بورد</li><li>Neo-Noir</li><li>ما قبل الإنتاج</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Storyboard</bdi></dd></div><div><dt>Style</dt><dd><bdi>Neo-Noir</bdi></dd></div><div><dt>Includes</dt><dd><bdi>6 Shots · Camera Moves · Scene Notes</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
 
@@ -558,25 +556,25 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
     <article class="card" data-reveal style="--d:0ms" tabindex="0" role="button" aria-label="افتح بوستر عرض بيتزا Galaxy">
       <div class="frame"><img src="w01-galaxy-pizza.jpg" data-full="w01-galaxy-pizza.jpg" alt="بوستر عرض بيتزا Galaxy" loading="lazy" decoding="async" width="879" height="1100"></div>
       <div class="cap"><div><b>بوستر عرض — Galaxy Pizza</b><small>تصميم إعلاني لمنتج جديد</small></div><span class="plate">01</span></div>
-      <div class="info"><p class="desc">بوستر لمطعم Galaxy: خلفية سودا بتبرز ألوان البيتزا، وعنوان طويل بالأبيض والأصفر، وأسهم مرسومة باليد بتقود العين للمنتج وزر «اطلب الآن».</p><ul class="tags"><li>مطاعم</li><li>إعلان منتج</li><li>دعوة للطلب</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Promo Poster</bdi></dd></div><div><dt>Style</dt><dd><bdi>Dark · Appetizing</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Product Photo · Headline · CTA</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
     <article class="card" data-reveal style="--d:70ms" tabindex="0" role="button" aria-label="افتح بوستر عرض برجر Galaxy">
       <div class="frame"><img src="w02-galaxy-burger.jpg" data-full="w02-galaxy-burger.jpg" alt="بوستر عرض برجر Galaxy" loading="lazy" decoding="async" width="1100" height="1100"></div>
       <div class="cap"><div><b>بوستر عرض — Galaxy Burger</b><small>تصميم إعلاني بخصم ٢٠٪</small></div><span class="plate">02</span></div>
-      <div class="info"><p class="desc">بوستر عرض خصم ٢٠٪: نار في أعلى التصميم بتأكد فكرة «حار ولذيذ»، والأصفر على الأسود بيبرز الاسم والعرض وزر الطلب.</p><ul class="tags"><li>عرض خصم</li><li>مطاعم</li><li>تباين قوي</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Offer Poster</bdi></dd></div><div><dt>Style</dt><dd><bdi>High Contrast · Fire</bdi></dd></div><div><dt>Includes</dt><dd><bdi>20% Off · CTA</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
     <article class="card" data-reveal style="--d:140ms" tabindex="0" role="button" aria-label="افتح تصميم توضيحي لأكياس التغليف">
       <div class="frame"><img src="w03-galaxy-packaging.jpg" data-full="w03-galaxy-packaging.jpg" alt="تصميم توضيحي لأكياس التغليف" loading="lazy" decoding="async" width="733" height="1100"></div>
       <div class="cap"><div><b>Packaging Mockup</b><small>معاينة الشعار على التغليف</small></div><span class="plate">03</span></div>
-      <div class="info"><p class="desc">معاينة لشعار Galaxy على أكياس كرافت، بتبين شكل الهوية على تغليف التيك أواي وثبات الشعار على خامة حقيقية.</p><ul class="tags"><li>Mockup</li><li>تغليف</li><li>تطبيق الهوية</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Packaging Mockup</bdi></dd></div><div><dt>Style</dt><dd><bdi>Kraft · Realistic</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Logo on Takeaway Bags</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
     <article class="card" data-reveal style="--d:210ms" tabindex="0" role="button" aria-label="افتح شعار Galaxy">
       <div class="frame"><img src="w04-galaxy-logo.jpg" data-full="w04-galaxy-logo.jpg" alt="شعار Galaxy" loading="lazy" decoding="async" width="1100" height="1100"></div>
       <div class="cap"><div><b>الشعار الرئيسي — Galaxy</b><small>تصميم هوية بصرية</small></div><span class="plate">04</span></div>
-      <div class="info"><p class="desc">شعار دائري بيدمج المنتجين الأساسيين للمطعم: نص برجر فوق ونص بيتزا تحت، والاسم في النص بخط مدور ودافي.</p><ul class="tags"><li>شعار</li><li>دمج رمزين</li><li>ألوان شهية</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Logo Design</bdi></dd></div><div><dt>Style</dt><dd><bdi>Playful · Warm</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Burger + Pizza Icon · Wordmark</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
   </div>
@@ -596,7 +594,7 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
     <article class="card single-wrap" data-reveal tabindex="0" role="button" aria-label="افتح شعار ZahRA Book Store">
       <div class="frame"><img src="w05-zahra-logo.jpg" data-full="w05-zahra-logo.jpg" alt="شعار ZahRA Book Store" loading="lazy" decoding="async" width="1100" height="1100"></div>
       <div class="cap"><div><b>شعار — ZahRA Book Store</b><small>هوية بصرية بطابع تراثي</small></div><span class="plate">01</span></div>
-      <div class="info"><p class="desc">شعار لمكتبة بطابع تراثي: كومة كتب وفوقها مصباح سحري، ومعاهم باب وكتاب مفتوح حوالين الاسم، بدرجات البني على خلفية بيج.</p><ul class="tags"><li>شعار</li><li>تراثي</li><li>مكتبة</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Logo Design</bdi></dd></div><div><dt>Style</dt><dd><bdi>Vintage</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Books · Magic Lamp · Wordmark</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
   </div>
@@ -616,13 +614,13 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
     <article class="card" data-reveal style="--d:0ms" tabindex="0" role="button" aria-label="افتح إنفوجرافيك Pharmacodynamics">
       <div class="frame"><img src="w06-pharmacodynamics.jpg" data-full="w06-pharmacodynamics.jpg" alt="إنفوجرافيك Pharmacodynamics" loading="lazy" decoding="async" width="777" height="1100"></div>
       <div class="cap"><div><b>Pharmacodynamics</b><small>إنفوجرافيك علمي تعليمي</small></div><span class="plate">01</span></div>
-      <div class="info"><p class="desc">إنفوجرافيك تعليمي بيلخص أساسيات الـ Pharmacodynamics في ٥ محطات: تفاعل الدواء مع المستقبل، وTherapeutic Index، وEfficacy وPotency، وأنواع تأثير الدواء، وآلية العمل. عمل جماعي لطلاب قسم الفارما.</p><ul class="tags"><li>Pharmacology</li><li>تعليمي</li><li>عمل جماعي</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Medical Infographic</bdi></dd></div><div><dt>Style</dt><dd><bdi>Educational · Team Work</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Pharmacodynamics · TI · MOA</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
     <article class="card" data-reveal style="--d:80ms" tabindex="0" role="button" aria-label="افتح إنفوجرافيك Autonomic Receptors">
       <div class="frame"><img src="w07-autonomic-receptors.jpg" data-full="w07-autonomic-receptors.jpg" alt="إنفوجرافيك Autonomic Receptors" loading="lazy" decoding="async" width="1100" height="1100"></div>
       <div class="cap"><div><b>Autonomic Receptors — ADRS</b><small>إنفوجرافيك علمي تعليمي</small></div><span class="plate">02</span></div>
-      <div class="info"><p class="desc">بوستر علمي عن تغير استجابة المستقبلات اللاإرادية حسب الـ ligand والسياق: جدول للأدوار التقليدية وشرح G-protein switching وBiased Agonism. عمل جماعي لطلاب قسم الفارما.</p><ul class="tags"><li>Receptors</li><li>بوستر علمي</li><li>عمل جماعي</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Scientific Poster</bdi></dd></div><div><dt>Style</dt><dd><bdi>Educational · Team Work</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Receptors · G-protein · Biased Agonism</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
   </div>
@@ -642,25 +640,25 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
     <article class="card" data-reveal style="--d:0ms" tabindex="0" role="button" aria-label="افتح بوست دعوة للمشاركة">
       <div class="frame"><img src="w08-sharek-maana.jpg" data-full="w08-sharek-maana.jpg" alt="بوست دعوة للمشاركة" loading="lazy" decoding="async" width="1080" height="1080"></div>
       <div class="cap"><div><b>شارك معانا</b><small>بوست تفاعلي لصفحة محتوى</small></div><span class="plate">01</span></div>
-      <div class="info"><p class="desc">بوست تفاعلي بيدعو المتابعين يقترحوا موضوعات الحلقات: صورة بإضاءة جانبية على ناحية والنص على الناحية التانية، وعنوان أخضر بيلفت النظر.</p><ul class="tags"><li>تفاعل</li><li>صناعة محتوى</li><li>بوست مربع</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Social Post</bdi></dd></div><div><dt>Style</dt><dd><bdi>Dark · Engagement</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Photo · Headline · CTA</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
     <article class="card" data-reveal style="--d:70ms" tabindex="0" role="button" aria-label="افتح إعلان شركة المصطفى للسياحة">
       <div class="frame"><img src="w09-almustafa-travel.jpg" data-full="w09-almustafa-travel.jpg" alt="إعلان شركة المصطفى للسياحة" loading="lazy" decoding="async" width="1080" height="1080"></div>
       <div class="cap"><div><b>شركة المصطفى للسياحة</b><small>بوست خدمات حج وعمرة</small></div><span class="plate">02</span></div>
-      <div class="info"><p class="desc">إعلان خدمات لشركة سياحة: صورة الحرم المكي خلفية، وقائمة الخدمات مترتبة في نقاط، وأرقام الحجز واضحة في الأسفل.</p><ul class="tags"><li>حج وعمرة</li><li>إعلان خدمات</li><li>سياحة</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Service Ad</bdi></dd></div><div><dt>Style</dt><dd><bdi>Travel · Hajj &amp; Umrah</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Services List · Contact Info</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
     <article class="card" data-reveal style="--d:140ms" tabindex="0" role="button" aria-label="افتح غلاف رواية">
       <div class="frame"><img src="w10-novel-cover.jpg" data-full="w10-novel-cover.jpg" alt="غلاف رواية" loading="lazy" decoding="async" width="618" height="1100"></div>
       <div class="cap"><div><b>غلاف رواية</b><small>تصميم غلاف عمل أدبي</small></div><span class="plate">03</span></div>
-      <div class="info"><p class="desc">غلاف رواية «ماذا يتعاطون في الريف؟» للكاتبة إسراء رزق شحاتة: شخصيتين مكان رؤوسهم خطوط متلخبطة كتعبير بصري عن التشوش، على خلفية نبيتي بعنوان أصفر.</p><ul class="tags"><li>غلاف كتاب</li><li>رمزية</li><li>كولاج</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Book Cover</bdi></dd></div><div><dt>Style</dt><dd><bdi>Symbolic · Collage</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Title · Illustration · Author Name</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
     <article class="card" data-reveal style="--d:210ms" tabindex="0" role="button" aria-label="افتح بوست اقتباس تحفيزي">
       <div class="frame"><img src="w11-quote-post.jpg" data-full="w11-quote-post.jpg" alt="بوست اقتباس تحفيزي" loading="lazy" decoding="async" width="940" height="788"></div>
       <div class="cap"><div><b>بوست اقتباس</b><small>تصميم محتوى تحفيزي</small></div><span class="plate">04</span></div>
-      <div class="info"><p class="desc">بوست اقتباس تحفيزي بأجواء تخرج: خلفية بنفسجي، ونص أصفر كبير في المنتصف، وحسابات التواصل في الأسفل.</p><ul class="tags"><li>محتوى تحفيزي</li><li>تخرج</li><li>اقتباس</li></ul></div>
+      <dl class="specs" dir="ltr"><div><dt>Type</dt><dd><bdi>Quote Post</bdi></dd></div><div><dt>Style</dt><dd><bdi>Motivational · Graduation</bdi></dd></div><div><dt>Includes</dt><dd><bdi>Quote · Social Handles</bdi></dd></div></dl>
       <span class="hint">عرض التفاصيل</span>
     </article>
   </div>
@@ -699,8 +697,7 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
   <figure>
     <img id="lb-img" alt="">
     <figcaption><b id="lb-title"></b><span id="lb-sub"></span></figcaption>
-    <p class="lb-desc" id="lb-desc"></p>
-    <ul class="tags" id="lb-tags"></ul>
+    <dl class="specs" id="lb-specs" dir="ltr"></dl>
   </figure>
   <div class="lb-count" id="lb-count"></div>
 </div>
@@ -845,8 +842,7 @@ footer .top:hover{color:var(--gold); border-color:var(--gold);}
     lbImg.alt = img.alt || '';
     lbTitle.textContent = card.querySelector('.cap b').textContent;
     lbSub.textContent = card.querySelector('.cap small').textContent;
-    document.getElementById('lb-desc').textContent = card.querySelector('.desc').textContent;
-    document.getElementById('lb-tags').innerHTML = card.querySelector('.tags').innerHTML;
+    document.getElementById('lb-specs').innerHTML = card.querySelector('.specs').innerHTML;
     lb.querySelector('figure').scrollTop = 0;
     lbCount.textContent = (index + 1) + ' / ' + items.length;
   }
