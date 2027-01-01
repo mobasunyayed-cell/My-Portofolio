@@ -431,6 +431,15 @@ section.category::before{content:attr(data-word); position:absolute; top:2vh; le
 @media (min-width:1100px){#rest .rows{grid-template-columns:1.667fr 1.8fr;}}
 @media (max-width:520px){#gallery .project .row{flex-direction:column;} #gallery .project .shot{flex:none !important; width:100%;}}
 
+.extra .lead{max-width:640px; font-size:1.05rem; line-height:2; color:var(--paper);}
+.tiles{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px;}
+.tile{background:var(--ink-2); border:1px solid var(--line); border-radius:16px; padding:20px;}
+.tile i{font-style:normal; color:var(--gold); font-family:'Lalezar',sans-serif; font-size:1.6rem; display:block; text-align:right;}
+.tile h3{font-size:1.05rem; margin:6px 0;}
+.tile p{color:var(--paper-dim); font-size:.86rem; line-height:1.8;}
+.steps .tile{border-top:3px solid var(--gold);}
+.cta{display:inline-block; margin-top:24px; background:var(--gold); color:var(--ink); font-weight:700; padding:13px 26px; border-radius:999px; text-decoration:none;}
+
 </style>
 <noscript><style>[data-reveal]{opacity:1 !important;transform:none !important;}</style></noscript>
 </head>
@@ -446,6 +455,8 @@ section.category::before{content:attr(data-word); position:absolute; top:2vh; le
     <li><a href="#brand">شعارات</a></li>
     <li><a href="#med">بوسترات طبية</a></li>
     <li><a href="#soc">سوشيال ميديا</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
   </ul>
   <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="القائمة">
     <i></i><i></i><i></i>
@@ -458,6 +469,8 @@ section.category::before{content:attr(data-word); position:absolute; top:2vh; le
   <a href="#brand">شعارات <small>03</small></a>
   <a href="#med">بوسترات طبية <small>04</small></a>
   <a href="#soc">سوشيال ميديا <small>05</small></a>
+  <a href="#services">Services <small>06</small></a>
+  <a href="#about">About <small>07</small></a>
 </div>
 
 <header class="hero" id="top">
@@ -722,6 +735,33 @@ section.category::before{content:attr(data-word); position:absolute; top:2vh; le
       <span class="hint">عرض التفاصيل</span>
     </article>
   </div>
+</section>
+
+<section class="category extra" id="services" data-word="SERVICES">
+  <div class="sec-head"><span class="tag">Services</span><h2>أقدر أساعدك في إيه؟</h2></div>
+  <div class="tiles">
+    <div class="tile" data-reveal><i dir="ltr">01</i><h3><bdi>Logo &amp; Branding</bdi></h3><p>شعار وألوان وخطوط وتطبيق الهوية على التغليف.</p></div>
+    <div class="tile" data-reveal><i dir="ltr">02</i><h3><bdi>Posters &amp; Ads</bdi></h3><p>بوسترات عروض وإعلانات وفعاليات.</p></div>
+    <div class="tile" data-reveal><i dir="ltr">03</i><h3><bdi>Social Media Design</bdi></h3><p>بوستات وستوري وكاروسيل بشكل موحد.</p></div>
+    <div class="tile" data-reveal><i dir="ltr">04</i><h3><bdi>Medical Infographics</bdi></h3><p>تبسيط المعلومة الطبية في تصميم سهل يتقري.</p></div>
+    <div class="tile" data-reveal><i dir="ltr">05</i><h3><bdi>Motion &amp; Video</bdi></h3><p>Thumbnails وLower Third وStoryboard.</p></div>
+  </div>
+  <a class="cta" data-reveal href="https://wa.me/201550746066" target="_blank" rel="noopener">عندك مشروع؟ كلمني على WhatsApp</a>
+</section>
+
+<section class="category extra" id="process" data-word="PROCESS">
+  <div class="sec-head"><span class="tag">Process</span><h2>بشتغل إزاي؟</h2></div>
+  <div class="tiles steps">
+    <div class="tile" data-reveal><i dir="ltr">01</i><h3><bdi>Brief</bdi></h3><p>بفهم الفكرة والجمهور والمطلوب.</p></div>
+    <div class="tile" data-reveal><i dir="ltr">02</i><h3><bdi>Concept</bdi></h3><p>بجمع references وبرسم الاتجاه.</p></div>
+    <div class="tile" data-reveal><i dir="ltr">03</i><h3><bdi>Design</bdi></h3><p>بنفذ التصميم وبعدله حسب ملاحظاتك.</p></div>
+    <div class="tile" data-reveal><i dir="ltr">04</i><h3><bdi>Delivery</bdi></h3><p>بسلم الملفات بالمقاسات المطلوبة.</p></div>
+  </div>
+</section>
+
+<section class="category extra" id="about" data-word="ABOUT">
+  <div class="sec-head"><span class="tag">About Me</span><h2>مين أنا؟</h2></div>
+  <p class="lead" data-reveal>أنا محمد بسيوني، طالب طب ومصمم جرافيك. بجمع بين الفهم العلمي والحس البصري، عشان المعلومة المعقدة توصل بشكل واضح، والبراند يظهر بشخصية مميزة.</p>
 </section>
 
 </main>
